@@ -30,7 +30,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       }`}
     >
       <div className="p-3 flex items-center justify-between">
-        {isOpen && <h1 className="font-bold text-lg text-white ml-2">KnowledgeAI</h1>}
+        {isOpen && <h1 className="font-bold text-lg text-white ml-2">PineKnowledge</h1>}
         <button 
           onClick={() => setIsOpen(!isOpen)}
           className="p-2 hover:bg-[#1a1a1a] rounded-lg transition-colors text-gray-400"

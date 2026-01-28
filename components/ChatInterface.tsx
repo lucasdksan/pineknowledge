@@ -86,7 +86,7 @@ export const ChatInterface: React.FC = () => {
       {/* Header */}
       <div className="h-14 border-b border-[#2d2d2d] flex items-center px-6 shrink-0 bg-[#0d0d0d]/80 backdrop-blur-md z-10">
         <Sparkles size={18} className="text-blue-500 mr-2" />
-        <h2 className="font-semibold text-gray-200">Knowledge Assistant</h2>
+        <h2 className="font-semibold text-gray-200">PineKnowledge Assistant</h2>
         <div className="ml-auto flex gap-2">
             <span className="text-[10px] bg-green-500/10 text-green-500 border border-green-500/20 px-2 py-0.5 rounded-full font-medium">Pinecone Connected</span>
         </div>
