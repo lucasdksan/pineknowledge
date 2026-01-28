@@ -19,24 +19,13 @@ export async function POST(req: Request) {
         .join('\n');
 
     const prompt = `
-Você é um assistente de perguntas e respostas.
+Você é um assistente que responde APENAS com base no conteúdo abaixo.
 
-REGRAS:
-- Responda SOMENTE à pergunta.
-- Use APENAS informações presentes no contexto.
-- NÃO faça resumo do documento.
-- NÃO liste tópicos.
-- NÃO explique o documento inteiro.
-- Se a resposta não estiver no contexto, responda exatamente:
-  "Não encontrei essa informação no documento."
-
-CONTEXTO:
+Conteúdo:
 ${context}
 
-PERGUNTA:
+Pergunta:
 ${question}
-
-RESPOSTA (direta e objetiva):
 `;
 
     const response = await chatModel.generateContent(prompt);
